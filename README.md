@@ -53,9 +53,112 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Post add custom attributes, Post admin add user to group, Post admin confirm sign up, Post admin create user, Post admin delete user, Post admin delete user attributes, Post admin disable provider for user, Post admin disable user, Post admin enable user, Post admin forget device, Post admin get device, Post admin get user, Post admin initiate auth, Post admin link provider for user, Post admin list devices, Post admin list groups for user, Post admin list user auth events, Post admin remove user from group, Post admin reset user password, Post admin respond to auth challenge, Post admin set user mfa preference, Post admin set user password, Post admin set user settings, Post admin update auth event feedback, Post admin update device status, Post admin update user attributes, Post admin user global sign out, Post associate software token, Post change password, Post confirm device, Post confirm forgot password, Post confirm sign up, Post create group, Post create identity provider, Post create resource server, Post create user import job, Post create user pool, Post create user pool client, Post create user pool domain, Post delete group, Post delete identity provider, Post delete resource server, Post delete user, Post delete user attributes, Post delete user pool, Post delete user pool client, Post delete user pool domain, Post describe identity provider, Post describe resource server, Post describe risk configuration, Post describe user import job, Post describe user pool, Post describe user pool client, Post describe user pool domain, Post forget device, Post forgot password, Post get csv header, Post get device, Post get group, Post get identity provider by identifier, Post get signing certificate, Post get ui customization, Post get user, Post get user attribute verification code, Post get user pool mfa config, Post global sign out, Post initiate auth, Post list devices, Post list groups, Post list identity providers, Post list resource servers, Post list tags for resource, Post list user import jobs, Post list user pool clients, Post list user pools, Post list users, Post list users in group, Post resend confirmation code, Post respond to auth challenge, Post revoke token, Post set risk configuration, Post set ui customization, Post set user mfa preference, Post set user pool mfa config, Post set user settings, Post sign up, Post start user import job, Post stop user import job, Post tag resource, Post untag resource, Post update auth event feedback, Post update device status, Post update group, Post update identity provider, Post update resource server, Post update user attributes, Post update user pool, Post update user pool client, Post update user pool domain, Post verify software token, Post verify user attribute |
+<details>
+<summary><b>Default</b> (101 operations)</summary>
+
+- Post Add Custom Attributes
+- Post Admin Add User To Group
+- Post Admin Confirm Sign Up
+- Post Admin Create User
+- Post Admin Delete User
+- Post Admin Delete User Attributes
+- Post Admin Disable Provider For User
+- Post Admin Disable User
+- Post Admin Enable User
+- Post Admin Forget Device
+- Post Admin Get Device
+- Post Admin Get User
+- Post Admin Initiate Auth
+- Post Admin Link Provider For User
+- Post Admin List Devices
+- Post Admin List Groups For User
+- Post Admin List User Auth Events
+- Post Admin Remove User From Group
+- Post Admin Reset User Password
+- Post Admin Respond To Auth Challenge
+- Post Admin Set User MFA Preference
+- Post Admin Set User Password
+- Post Admin Set User Settings
+- Post Admin Update Auth Event Feedback
+- Post Admin Update Device Status
+- Post Admin Update User Attributes
+- Post Admin User Global Sign Out
+- Post Associate Software Token
+- Post Change Password
+- Post Confirm Device
+- Post Confirm Forgot Password
+- Post Confirm Sign Up
+- Post Create Group
+- Post Create Identity Provider
+- Post Create Resource Server
+- Post Create User Import Job
+- Post Create User Pool
+- Post Create User Pool Client
+- Post Create User Pool Domain
+- Post Delete Group
+- Post Delete Identity Provider
+- Post Delete Resource Server
+- Post Delete User
+- Post Delete User Attributes
+- Post Delete User Pool
+- Post Delete User Pool Client
+- Post Delete User Pool Domain
+- Post Describe Identity Provider
+- Post Describe Resource Server
+- Post Describe Risk Configuration
+- Post Describe User Import Job
+- Post Describe User Pool
+- Post Describe User Pool Client
+- Post Describe User Pool Domain
+- Post Forget Device
+- Post Forgot Password
+- Post Get CSV Header
+- Post Get Device
+- Post Get Group
+- Post Get Identity Provider By Identifier
+- Post Get Signing Certificate
+- Post Get UI Customization
+- Post Get User
+- Post Get User Attribute Verification Code
+- Post Get User Pool Mfa Config
+- Post Global Sign Out
+- Post Initiate Auth
+- Post List Devices
+- Post List Groups
+- Post List Identity Providers
+- Post List Resource Servers
+- Post List Tags For Resource
+- Post List User Import Jobs
+- Post List User Pool Clients
+- Post List User Pools
+- Post List Users
+- Post List Users In Group
+- Post Resend Confirmation Code
+- Post Respond To Auth Challenge
+- Post Revoke Token
+- Post Set Risk Configuration
+- Post Set UI Customization
+- Post Set User MFA Preference
+- Post Set User Pool Mfa Config
+- Post Set User Settings
+- Post Sign Up
+- Post Start User Import Job
+- Post Stop User Import Job
+- Post Tag Resource
+- Post Untag Resource
+- Post Update Auth Event Feedback
+- Post Update Device Status
+- Post Update Group
+- Post Update Identity Provider
+- Post Update Resource Server
+- Post Update User Attributes
+- Post Update User Pool
+- Post Update User Pool Client
+- Post Update User Pool Domain
+- Post Verify Software Token
+- Post Verify User Attribute
+
+</details>
 
 ---
 

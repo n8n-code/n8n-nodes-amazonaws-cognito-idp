@@ -8,7 +8,7 @@ import type {
 export class AmazonawsCognitoIdpApi implements ICredentialType {
 	name = 'N8nDevAmazonawsCognitoIdpApi';
 
-	displayName = 'amazonaws-cognito-idp API';
+	displayName = 'Amazonaws Cognito Idp API';
 
 	icon: Icon = { light: 'file:../nodes/AmazonawsCognitoIdp/amazonaws-cognito-idp.png', dark: 'file:../nodes/AmazonawsCognitoIdp/amazonaws-cognito-idp.dark.png' };
 
@@ -22,7 +22,7 @@ export class AmazonawsCognitoIdpApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'http://cognito-idp.us-east-1.amazonaws.com',
-			description: 'The base URL of your amazonaws-cognito-idp API server',
+			description: 'The base URL of your Amazonaws Cognito Idp API server',
 		},
 		{
 			displayName: 'API Key',

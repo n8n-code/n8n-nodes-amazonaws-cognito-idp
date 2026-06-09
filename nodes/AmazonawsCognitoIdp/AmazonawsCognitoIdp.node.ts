@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class AmazonawsCognitoIdp implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'amazonaws-cognito-idp',
+		displayName: 'Amazonaws Cognito Idp',
 		name: 'N8nDevAmazonawsCognitoIdp',
 		icon: { light: 'file:./amazonaws-cognito-idp.png', dark: 'file:./amazonaws-cognito-idp.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'Using the Amazon Cognito user pools API, you can create a user pool to manage directories and users. You can authenticate a user to obtain tokens related to user identity and access policies.</p..',
-		defaults: { name: 'amazonaws-cognito-idp' },
+		description: 'Amazon Cognito user pools manage directories, users, and authentication for identity and access tokens.',
+		defaults: { name: 'Amazonaws Cognito Idp' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

@@ -1280,7 +1280,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -1406,7 +1406,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -1558,7 +1558,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -1709,7 +1709,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -2020,7 +2020,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -2146,7 +2146,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -2298,7 +2298,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -2424,7 +2424,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -2550,7 +2550,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -2676,7 +2676,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -2854,7 +2854,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -2980,7 +2980,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -3106,7 +3106,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -3132,7 +3132,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Client Id",
+			"displayName": "Client ID",
 			"name": "ClientId",
 			"type": "string",
 			"default": "",
@@ -3388,7 +3388,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -3540,7 +3540,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -3792,7 +3792,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -3992,7 +3992,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -4168,7 +4168,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -4320,7 +4320,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -4471,7 +4471,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -4497,7 +4497,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Client Id",
+			"displayName": "Client ID",
 			"name": "ClientId",
 			"type": "string",
 			"default": "",
@@ -4866,7 +4866,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -4966,7 +4966,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -5143,7 +5143,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -5295,7 +5295,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -5347,7 +5347,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Event Id",
+			"displayName": "Event ID",
 			"name": "EventId",
 			"type": "string",
 			"default": "",
@@ -5483,7 +5483,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -5670,7 +5670,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -5847,7 +5847,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -6425,7 +6425,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Client Id",
+			"displayName": "Client ID",
 			"name": "ClientId",
 			"type": "string",
 			"default": "",
@@ -6703,7 +6703,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Client Id",
+			"displayName": "Client ID",
 			"name": "ClientId",
 			"type": "string",
 			"default": "",
@@ -7006,7 +7006,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -7181,7 +7181,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -7435,7 +7435,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -7638,7 +7638,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -8438,7 +8438,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -8564,7 +8564,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Id Token Validity",
+			"displayName": "ID Token Validity",
 			"name": "IdTokenValidity",
 			"type": "number",
 			"default": 0,
@@ -9100,7 +9100,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -9251,7 +9251,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -9351,7 +9351,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -9477,7 +9477,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -9829,7 +9829,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -9929,7 +9929,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -9955,7 +9955,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Client Id",
+			"displayName": "Client ID",
 			"name": "ClientId",
 			"type": "string",
 			"default": "",
@@ -10081,7 +10081,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -10181,7 +10181,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -10307,7 +10307,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -10433,7 +10433,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -10458,7 +10458,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Client Id",
+			"displayName": "Client ID",
 			"name": "ClientId",
 			"type": "string",
 			"default": "",
@@ -10558,7 +10558,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -10584,7 +10584,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "JobId",
 			"type": "string",
 			"default": "",
@@ -10684,7 +10684,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -10784,7 +10784,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -10810,7 +10810,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Client Id",
+			"displayName": "Client ID",
 			"name": "ClientId",
 			"type": "string",
 			"default": "",
@@ -11135,7 +11135,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Client Id",
+			"displayName": "Client ID",
 			"name": "ClientId",
 			"type": "string",
 			"default": "",
@@ -11361,7 +11361,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -11612,7 +11612,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -11712,7 +11712,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -11838,7 +11838,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -11938,7 +11938,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -11963,7 +11963,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Client Id",
+			"displayName": "Client ID",
 			"name": "ClientId",
 			"type": "string",
 			"default": "",
@@ -12314,7 +12314,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -12620,7 +12620,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Client Id",
+			"displayName": "Client ID",
 			"name": "ClientId",
 			"type": "string",
 			"default": "",
@@ -12970,7 +12970,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -13170,7 +13170,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -13370,7 +13370,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -13620,7 +13620,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -13821,7 +13821,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -14196,7 +14196,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -14446,7 +14446,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -14622,7 +14622,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Client Id",
+			"displayName": "Client ID",
 			"name": "ClientId",
 			"type": "string",
 			"default": "",
@@ -14848,7 +14848,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Client Id",
+			"displayName": "Client ID",
 			"name": "ClientId",
 			"type": "string",
 			"default": "",
@@ -15167,7 +15167,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Client Id",
+			"displayName": "Client ID",
 			"name": "ClientId",
 			"type": "string",
 			"default": "",
@@ -15292,7 +15292,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -15317,7 +15317,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Client Id",
+			"displayName": "Client ID",
 			"name": "ClientId",
 			"type": "string",
 			"default": "",
@@ -15492,7 +15492,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -15517,7 +15517,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Client Id",
+			"displayName": "Client ID",
 			"name": "ClientId",
 			"type": "string",
 			"default": "",
@@ -15817,7 +15817,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -16132,7 +16132,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Client Id",
+			"displayName": "Client ID",
 			"name": "ClientId",
 			"type": "string",
 			"default": "",
@@ -16434,7 +16434,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -16460,7 +16460,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "JobId",
 			"type": "string",
 			"default": "",
@@ -16560,7 +16560,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -16586,7 +16586,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "JobId",
 			"type": "string",
 			"default": "",
@@ -16938,7 +16938,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -16990,7 +16990,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Event Id",
+			"displayName": "Event ID",
 			"name": "EventId",
 			"type": "string",
 			"default": "",
@@ -17339,7 +17339,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -17514,7 +17514,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -17715,7 +17715,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -18043,7 +18043,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -18617,7 +18617,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
@@ -18643,7 +18643,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Client Id",
+			"displayName": "Client ID",
 			"name": "ClientId",
 			"type": "string",
 			"default": "",
@@ -18743,7 +18743,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Id Token Validity",
+			"displayName": "ID Token Validity",
 			"name": "IdTokenValidity",
 			"type": "number",
 			"default": 0,
@@ -19279,7 +19279,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "UserPoolId",
 			"type": "string",
 			"default": "",
